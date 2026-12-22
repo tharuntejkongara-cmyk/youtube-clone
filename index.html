@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+
+    <link rel="stylesheet" href="styles/youtube.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="left-section">
+            <button class="icon-button menu-button" aria-label="Menu">
+                <img class="menu" src="icons/menu-icon-hamburger-button-vector-260nw-2038360418.webp" alt="">
+            </button>
+            <img class="youtube-icon" src="icons/youtube-logo-icon.webp" alt="YouTube">
+        </div>
+
+        <div class="middle-section">
+            <input class="search" type="text" placeholder="Search" aria-label="Search">
+            <button class="search-button" aria-label="Search">
+                <img src="icons/pngtree-vector-search-icon-png-image_320926.jpg" alt="">
+            </button>
+            <button class="microphone" aria-label="Search with your voice">
+                <img src="icons/free-microphone-icon-342-thumb.png" alt="">
+            </button>
+        </div>
+
+        <div class="right-section">
+            <button class="icon-button create-button" aria-label="Create">
+                <img src="icons/create-button-with-plus-sign-icon_252779-1838.avif" alt="">
+            </button>
+
+            <div class="notification">
+                <button class="icon-button notification-button" aria-label="Notifications">
+                    <img src="icons/pngtree-vector-notification-icon-png-image_4187244.jpg" alt="">
+                </button>
+                <span class="countnotification">3</span>
+            </div>
+
+            <img class="account-avatar" src="icons/unnamed.jpg" alt="Account profile">
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-link">
+            <span class="sidebar-icon">⌂</span>
+            <span>Home</span>
+        </div>
+        <div class="sidebar-link">
+            <span class="sidebar-icon">▶</span>
+            <span>Shorts</span>
+        </div>
+        <div class="sidebar-link">
+            <span class="sidebar-icon">▣</span>
+            <span>Subscriptions</span>
+        </div>
+        <div class="sidebar-link">
+            <span class="sidebar-icon">▤</span>
+            <span>You</span>
+        </div>
+    </aside>
+
+    <!-- Main video grid -->
+    <main class="home-page">
+        <!-- Video 1 -->
+        <article class="video">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/hq720.avif" alt="HTML and CSS full course">
+                <span class="video-time">6:00:00</span>
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-avatar">
+                    <img class="pic" src="channelicons/superdev.jpg" alt="SuperSimpleDev">
+                </div>
+                <div class="channel-info">
+                    <p class="video-title">HTML &amp; CSS Full Course - Beginner to Pro</p>
+                    <p class="video-author">SuperSimpleDev <span class="verified" aria-label="Verified">✓</span></p>
+                    <p class="video-stats">20M views · 3 years ago</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Video 2 -->
+        <article class="video">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/hq720.webp" alt="George Krish official teaser">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-avatar">
+                    <img class="pic" src="channelicons/ak.jpg" alt="AK Entertainments">
+                </div>
+                <div class="channel-info">
+                    <p class="video-title">George Krish Official Teaser | Sharwa | Manasa Varanasi | Sreenu Vaitla | Anil Sunkara</p>
+                    <p class="video-author">AK Entertainments <span class="verified" aria-label="Verified">✓</span></p>
+                    <p class="video-stats">3.3K views · 30 minutes ago</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Video 3 -->
+        <article class="video">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/hq720.avif" alt="HTML and CSS full course">
+                <span class="video-time">6:00:00</span>
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-avatar">
+                    <img class="pic" src="channelicons/superdev.jpg" alt="SuperSimpleDev">
+                </div>
+                <div class="channel-info">
+                    <p class="video-title">HTML &amp; CSS Full Course - Beginner to Pro</p>
+                    <p class="video-author">SuperSimpleDev <span class="verified" aria-label="Verified">✓</span></p>
+                    <p class="video-stats">20M views · 3 years ago</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Video 4 -->
+        <article class="video">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/hq720.webp" alt="George Krish official teaser">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-avatar">
+                    <img class="pic" src="channelicons/ak.jpg" alt="AK Entertainments">
+                </div>
+                <div class="channel-info">
+                    <p class="video-title">George Krish Official Teaser | Sharwa | Manasa Varanasi | Sreenu Vaitla | Anil Sunkara</p>
+                    <p class="video-author">AK Entertainments <span class="verified" aria-label="Verified">✓</span></p>
+                    <p class="video-stats">3.3K views · 30 minutes ago</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Video 5 -->
+        <article class="video">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/hq720.avif" alt="HTML and CSS full course">
+                <span class="video-time">6:00:00</span>
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-avatar">
+                    <img class="pic" src="channelicons/superdev.jpg" alt="SuperSimpleDev">
+                </div>
+                <div class="channel-info">
+                    <p class="video-title">HTML &amp; CSS Full Course - Beginner to Pro</p>
+                    <p class="video-author">SuperSimpleDev <span class="verified" aria-label="Verified">✓</span></p>
+                    <p class="video-stats">20M views · 3 years ago</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Video 6 -->
+        <article class="video">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/hq720.webp" alt="George Krish official teaser">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-avatar">
+                    <img class="pic" src="channelicons/ak.jpg" alt="AK Entertainments">
+                </div>
+                <div class="channel-info">
+                    <p class="video-title">George Krish Official Teaser | Sharwa | Manasa Varanasi | Sreenu Vaitla | Anil Sunkara</p>
+                    <p class="video-author">AK Entertainments <span class="verified" aria-label="Verified">✓</span></p>
+                    <p class="video-stats">3.3K views · 30 minutes ago</p>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>

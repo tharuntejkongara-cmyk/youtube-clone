@@ -1,0 +1,33 @@
+/* Fixed navigation on the left side. */
+.sidebar {
+    position: fixed;
+    top: 56px;
+    left: 0;
+    bottom: 0;
+    width: 72px;
+    z-index: 90;
+    background-color: white;
+    padding-top: 5px;
+}
+
+.sidebar-link {
+    height: 74px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: rgb(20, 20, 20);
+}
+
+.sidebar-link:hover {
+    background-color: rgb(235, 235, 235);
+}
+
+.sidebar-icon {
+    font-size: 23px;
+    line-height: 25px;
+}
